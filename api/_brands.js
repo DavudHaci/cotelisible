@@ -72,6 +72,7 @@ const ONLINE_BRANDS = [
   }
 ];
 
+
 function getVisibleBrands(showMobile) {
   const mobileBrands = BRANDS.filter((b) => b.isMobile === true);
   const defaultBrands = BRANDS.filter((b) => b.isMobile === false);
